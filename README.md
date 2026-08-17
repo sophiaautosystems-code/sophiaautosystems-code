@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Sophia 👋</h1>h1>
+👋—🇬🇾···🔧🚀··→→···→······📌🌐—<h1 align="center">Hi, I'm Sophia 👋</h1>h1>
 <h3 align="center">Automation & Operations Specialist — Guyana 🇬🇾</h3>h3>
 
 <p align="center">
