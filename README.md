@@ -44,7 +44,7 @@ I build no-code and low-code automations that help small and medium businesses r
 ### 🌐 Let's Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Sophia%20Sumner-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/sophia-sumner-b484a21b5/)
-[![Email](https://img.shields.io/badge/Email-gywallart%40gmail.com-EA4335?style=flat&logo=gmail)](mailto:gywallart@gmail.com)
+[![Email](https://img.shields.io/badge/Email-sophia.autosystems%40gmail.com-EA4335?style=flat&logo=gmail)](mailto:sophia.autosystems@gmail.com)
 
 ---
 
